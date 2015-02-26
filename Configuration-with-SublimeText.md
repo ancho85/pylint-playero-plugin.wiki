@@ -1,7 +1,7 @@
 # Pylinter usage, step by step:
 * Install Pylinter via Package Control (or another way).
 * Open $pylintconfigpath/sublime-text-2/Packages/User/Pylinter.sublime-settings with your text editor.
-* Locate in the json format the index "python_path" and add the $PlayeroERPfullPath and also the $pylintPlayeroPluginFullPath. Both doesn't include the final slash(/) and are surrounded by hyphens.
+* Locate in the json format the index "python_path" and add the $PlayeroERPfullPath and also the $pylintPlayeroPluginFullPath. Both doesn't include the final slash(/) and are surrounded by quotes.
 * Locate "pylint_rc" and add $pylintPlayeroPluginFullPath/config/.pylintrc
 * If not yet configured, locate the "pylint_path" and add the full pylint.py path including the filename.
 * Locate "plugins" and set to "Playero". This is the plugin's name that must be loaded
