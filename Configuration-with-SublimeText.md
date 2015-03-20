@@ -17,6 +17,7 @@
 * Install SublimeCodeIntel via Package Control (or another way)
 * Open $pylintconfigpath/sublime-text-2/Packages/User/SublimeCodeIntel.sublime-settings with your text editor.
 * Locate "codeintel_config" index, inside locate "Python" index, and inside "pythonExtraPaths" set one by one all paths of Playero ERP to be included without the final slash(/). Some examples are: $PlayeroERPfullPath/python/python24/Lib/site-packages/linux, $PlayeroERPfullPath/core, $PlayeroERPfullPath/base/records and so on.   
+* If you don't get code completion with that configuration, create an index "codeintel_language_settings", subindex "Python" and set "codeintel_scan_extra_dir" to the list of paths as above.
 
 ***
 ### Final Notes:
